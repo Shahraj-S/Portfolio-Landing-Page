@@ -1,0 +1,639 @@
+/*-----Most-Wanted-Codes------*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+/*-----Most-Wanted-Codes-----*/
+.container{
+    max-width: 1320px;
+    margin: auto;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+body{
+    background-image: url("../images/background.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-family: "Epilogue", sans-serif;
+}
+/*--------Header Parts Starts here-------*/
+header .row{
+    justify-content: space-between;
+    align-items: center;
+}
+header .logo{
+    width: 208px;
+    height: 56px;
+}
+header ul li{
+    padding: 12px 24px;
+}
+header{
+    padding: 20px 0;
+    background-color: white;
+}
+header .button{
+    background-color: #A43DFF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+/*--------Header Parts Ends here-------*/
+                                       /*--------Hero Parts Starts here-------*/
+#hero-section .hero-details{
+    width: 50%;
+}
+#hero-section .hero-image{
+    width: 50%;
+}
+#hero-section h1{
+    font-size: 72px;
+    line-height: 84px;
+    color: #132238;
+}
+#hero-section p{
+    font-size: 18px;
+    line-height: 24px;
+    color: #556070;
+    padding: 24px 0 30px;
+}
+#hero-section .button{
+    padding: 12px 24px;
+    background-color: #A43DFF;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+#hero-section .row{
+    align-items: center;
+}
+#hero-section ul{
+    margin-top: 142px;
+    text-align: center;
+    padding: 17px 0;
+    gap: 5px;
+}
+#hero-section ul h4{
+    font-size: 32px;
+    color: #424E60;
+    margin-bottom: 8px;
+}
+#hero-section ul li{
+    padding: 17px 0;
+    background-color: #F6EBFF;
+    width: 200px;
+    border-radius: 4px;
+}
+#hero-section ul span{
+    font-size: 16px;
+    font-weight: 400;
+    color: #697484;
+}
+                                       /*--------Hero Parts Ends here-------*/
+                                       /*--------Introduction Parts Starts here-------*/
+#introduction .intro-cart{
+    background-color: white;
+    padding: 112px;
+    border-radius: 16px;
+    align-items: center;
+    width: 1320px;
+    height: 728px;
+}
+#introduction .intro-image{
+    width: 50%;
+}
+#introduction .intro-details{
+    width: 520px;
+    background-color: #FAFAFA;
+    height: 365px;
+}
+#introduction .intro-details h2{
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 50px;
+    color: #132238;
+}                                          
+#introduction .intro-details p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #556070;
+    padding: 32px 0;
+}
+#introduction .button{
+    background-color: #A43DFF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-align: center;
+    margin-right: 16px;
+}                                        
+#introduction .button-without{
+    color: #A43DFF;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-align: center;
+    border: 1px solid #A43DFF;
+}
+#introduction .social-media{
+    width: 264px;
+    padding: 12px;
+    margin-left: 60px;
+    margin-top: -50px;
+}
+#introduction .social-media ul{
+    align-items: center;
+    display: flex;
+}
+#introduction .social-media img{
+    padding: 12px 0;
+    background-color: white;
+}
+#introduction{
+    margin-bottom: -100px;
+}                                     
+                                       /*--------Introduction Parts Ends here-------*/
+                                       /*--------Work-Process- Parts starts here-------*/
+#work-process{
+    padding: 140px 0;
+    background-color: #F0F1F3;
+}
+#work-process .work-details{
+    width: 529px;
+    height: 240px;
+}
+#work-process .work-card{
+    width: 50%;
+}
+#work-process h2{
+    font-size: 48px;
+    font-weight: 600;
+    color: #132238;
+}
+#work-process p{
+    font-size: 18px;
+    font-weight: 400;
+    color : #697484;
+    padding: 24px 0;
+    line-height: 24px;
+}
+#work-process .work-cart{
+    width: 312px;
+    height: 276px;
+    padding: 32px;
+    background-color: #FCFCFC;
+    border-radius: 12px;
+}
+#work-process .row{
+    align-items: center;
+    justify-content: space-between;
+}
+#work-process .work-cart h4{
+    font-size: 20px;
+    color: #132238;
+    font-weight: 600;
+    padding-top: 32px;
+}
+#work-process .work-cart-d{
+    width: 312px;
+    height: 276px;
+    padding: 32px;
+    background-color: #FCFCFC;
+    border-radius: 12px;
+    margin-top: 24px;
+}
+#work-process .work-cart-d h4{
+    font-size: 20px;
+    color: #132238;
+    font-weight: 600;
+    padding-top: 32px;
+}
+                                       /*--------Work-Process-Parts Ends here-------*/
+                                       /*--------Portfolio-Parts Start here-------*/
+#portfolio .heading h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 600;
+    color: #132238;
+} 
+#portfolio .heading p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: #87909D;
+    line-height: 24px;
+    padding: 24px 0 70px;
+}
+#portfolio{
+    padding: 100px 0;
+}
+#portfolio .portfolio-cart{
+    width: calc(33.33% - 24px);
+    border: 1px solid #E6E8EB;
+    border-radius: 8px;
+}
+#portfolio .portfolio-details{
+    padding: 32px;
+}
+#portfolio .portfolio-details span{
+    font-size: 12px;
+    font-weight: 500;
+    color: #87909D;
+    padding-bottom: 4px;
+}
+#portfolio .portfolio-details h4{
+    font-size: 18px;
+    font-weight: 600;
+    color: #132238;
+    padding-bottom: 12px;
+}
+#portfolio .portfolio-details p{
+    font-size: 14px;
+    font-weight: 400;
+    color: #556070;
+    padding-bottom: 20px;
+    line-height: 20px;
+}
+#portfolio .button-without{
+    color: #A43DFF;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-align: center;
+    border: 1px solid #A43DFF;
+}
+#portfolio .portfolio-img img{
+    width: 100%;
+}
+#portfolio .row{
+    gap: 24px;
+}
+#portfolio .port-button a{
+    background-color: #A43DFF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    text-align: center;
+}
+#portfolio .port-button{
+    margin: auto;
+    padding-top: 50px;
+}
+                                       /*--------Portfolio-Parts Ends here-------*/
+                                       /*--------Idea-Parts Start here-------*/
+#idea{
+    padding: 100px 0;
+    background-color: #132238;
+}
+#idea .idea-details h2{
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 56px;
+    color: white;
+    text-align: center;
+}
+#idea .idea-details p{
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #A5ACB5;
+    padding: 32px 0;
+    text-align: center;
+}
+#idea .idea-details a{
+    background-color: #A43DFF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+#idea .idea-button{
+    margin: auto;
+    display: flex;
+    width: fit-content;
+}                      
+                                       /*--------Idea-Parts Ends here-------*/
+                                       /*--------Blog-Parts Starts here-------*/
+#blog{
+    padding: 100px 0;
+}
+#blog .heading h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 600;
+    color: #132238;
+} 
+#blog .heading p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: #87909D;
+    line-height: 24px;
+    padding: 24px 0 70px;
+}
+#blog .blog-image img{
+    width: 100%;
+    max-width: 100%;
+    border-radius: 8px 8px 0 0;
+}
+#blog .blog-details{
+    padding: 24px;
+}
+#blog .blog-cart{
+    width: calc(25% - 24px);
+    border-radius: 8px;
+    border: 1px solid #F0F1F3;
+}
+#blog .blog-details span{
+    font-size: 12px;
+    font-weight: 400;
+    color: #87909D;
+    padding-bottom: 8px;
+}                                
+#blog .blog-details p{
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+    line-height: 24px;
+}
+#blog .row{
+    gap: 24px;
+}                              
+                                       /*--------Blog-Parts Ends here-------*/
+                                       /*--------What i do-Parts start here-------*/
+#ido{
+    padding: 150px 0;
+    background: #F0F1F3;
+}
+#ido .what-i{
+    width: 529px;
+}
+#ido .what-right{
+    width: 50%;
+}
+#ido .what-i h2{
+    font-size: 48px;
+    font-weight: 600;
+    color: #333;
+}                                 
+#ido .what-i p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #87909D;
+    line-height: 24px;
+    padding: 24px 0 50px;
+}
+#ido .what-i a{
+    background-color: #A43DFF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+}
+#ido .info-banner{
+    padding: 32px;
+    background-color: white;
+    border-radius: 6px;
+    margin-bottom: 24px;
+
+}
+#ido .info-banner h3{
+    font-size: 24px;
+    font-weight: 600;
+    color: #132238;
+}
+#ido .info-banner p{
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #424E60;
+    padding-top: 12px;
+}
+#ido .row{
+    align-items: center;
+    justify-content: space-between;
+}                             
+                                       /*--------What i do-Parts Ends here-------*/
+                                       /*--------Client-Parts start here-------*/
+#client{
+    padding: 100px 0;
+}
+#client .heading h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 600;
+    color: #132238;
+}
+#client .heading p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: #87909D;
+    line-height: 24px;
+    padding: 24px 0;
+}
+#client .row{
+    align-items: center;
+    gap: 10px;
+}
+                                       /*--------Client-Parts Ends here-------*/
+                                       /*--------Testimonial-Parts Starts here-------*/
+#testimonial{
+    padding-bottom: 100px;
+}
+#testimonial .heading h2{
+    text-align: center;
+    font-size: 48px;
+    font-weight: 600;
+    color: #132238;
+}
+#testimonial .heading p{
+    text-align: center;
+    font-size: 18px;
+    font-weight: 400;
+    color: #87909D;
+    line-height: 24px;
+    padding: 24px 0 70px;
+}
+#testimonial .testimonial-details p{
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #2B384C;
+    text-align: center;
+    padding-bottom: 24px;
+}
+#testimonial .testimonial-details h6{
+    font-size: 18px;
+    font-weight: 500;
+    color: #000;
+    text-align: center;
+    padding-bottom: 8px;
+}
+#testimonial .testimonial-details span{
+    font-size: 16px;
+    font-weight: 300;
+    color: #000;
+    display: flex;
+    width: fit-content;
+    margin: auto;
+}
+                                      /*--------Testimonial-Parts Ends here-------*/
+                                      /*--------Contact-US-Parts Starts here-------*/
+#contact-us .contact-left h2{
+    font-size: 38px;
+    font-weight: 600;
+    color: #132238;
+}
+#contact-us .contact-left p{
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #87909D;
+    padding: 16px 0 35px;
+}
+#contact-us .left-banner{
+    width: 330px;
+    height: 90px;
+    padding: 24px;
+    align-items: center;
+    display: flex;
+    margin-bottom: 12px;
+}
+#contact-us .left-banner span{
+    font-size: 14px;
+    font-weight: 400;
+    color: #424E60;
+    padding-bottom: 4px;
+}
+#contact-us .left-banner h6{
+    font-size: 16px;
+    font-weight: 600;
+    color: #132238;
+}
+#contact-us .banner-img img{
+    padding-right: 13px;
+}
+#contact-us .social-media ul{
+    gap: 12px;
+    display: flex;
+    width: fit-content;
+}
+#contact-us .contact-left{
+    width: 50%;
+}
+#contact-us .last-form p{
+    font-size: 18px;
+    font-weight: 500;
+    line-height: 24px;
+    color: #87909D;
+    padding-bottom: 50px;
+}
+#contact-us .contact-right{
+    width: 50%;
+}
+#contact-us .row{
+    justify-content: space-between;
+    align-items: center;
+}
+#contact-us .contact-right input{
+     width: 100%;
+     height: 38px;
+     border: none;
+     border-bottom: 1px solid #E6E8EB;
+     margin-bottom: 24px;
+     padding : 12px 0;
+}
+#contact-us .contact-right textarea{
+     width: 100%;
+     height: 38px;
+     border: none;
+     border-bottom: 1px solid #E6E8EB;
+     margin-bottom: 50px;
+     padding: 12px 0;
+}
+#contact-us #special{
+    width: 150px;
+    height: 38px;
+    margin-right: 24px;
+}
+#contact-us #special2{
+    width: 350px;
+    height: 38px;
+}
+#contact-us .contact-right input,textarea::placeholder{
+    font-size: 18px;
+    font-weight: 400;
+    color: #697484;
+}
+#contact-us .contact-card{
+    padding: 88px;
+    background-color: white;
+    border-radius: 15px;
+}
+#contact-us .last-form button{
+    background-color: #A43DFF;
+    color: white;
+    padding: 12px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 4px;
+    border: none;
+}
+
+                                  /*--------Contact-US-Parts Ends here-------*/
+                                  /*--------Footer--Parts Start here-------*/
+
+#final-part{
+    padding: 100px 0 50px;
+    background-color: #2B384C;
+}
+footer .row{
+    justify-content: center;
+    align-items: center;
+}
+footer .logo{
+    width: 208px;
+    height: 56px;
+    margin-right: 50px;
+}
+footer ul li{
+    padding: 12px 24px;
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+}
+footer{
+    padding: 20px 0;
+    background-color: white;
+}
+#final-part span{
+    font-size: 16px;
+    font-weight: 400;
+    color: white;
+    margin-left: 50px;
+}                                
+                                  /*--------Footer-Parts Ends here-------*/
